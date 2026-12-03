@@ -5,7 +5,7 @@
     "selected": true,
     "_links": [
       {
-        "href": "https://web-api.varzesh3.com/v2.0/football/teams/6/stats/leagues/6/seasons",
+        "href": "https://web-api.varzesh3.ir/v2.0/football/teams/6/stats/leagues/6/seasons",
         "rel": "get-seasons",
         "method": "GET"
       }
@@ -17,7 +17,7 @@
     "selected": false,
     "_links": [
       {
-        "href": "https://web-api.varzesh3.com/v2.0/football/teams/6/stats/leagues/26/seasons",
+        "href": "https://web-api.varzesh3.ir/v2.0/football/teams/6/stats/leagues/26/seasons",
         "rel": "get-seasons",
         "method": "GET"
       }
@@ -29,7 +29,7 @@
     "selected": false,
     "_links": [
       {
-        "href": "https://web-api.varzesh3.com/v2.0/football/teams/6/stats/leagues/22/seasons",
+        "href": "https://web-api.varzesh3.ir/v2.0/football/teams/6/stats/leagues/22/seasons",
         "rel": "get-seasons",
         "method": "GET"
       }
@@ -41,7 +41,7 @@
     "selected": false,
     "_links": [
       {
-        "href": "https://web-api.varzesh3.com/v2.0/football/teams/6/stats/leagues/316/seasons",
+        "href": "https://web-api.varzesh3.ir/v2.0/football/teams/6/stats/leagues/316/seasons",
         "rel": "get-seasons",
         "method": "GET"
       }

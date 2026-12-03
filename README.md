@@ -4,7 +4,7 @@
 
 # varzesh3-mcp: Varzesh3 (ورزش سه) Iranian sports MCP server for AI agents
 
-**varzesh3-mcp is an unofficial, read-only MCP server that gives AI agents the data of Varzesh3 (varzesh3.com), the biggest Iranian sports site.**<br>
+**varzesh3-mcp is an unofficial, read-only MCP server that gives AI agents the data of Varzesh3 (varzesh3.ir), the biggest Iranian sports site.**<br>
 Its 18 tools read live scores, match details with goals, cards and lineups, league tables, fixtures and results, top scorers,<br>
 player profiles and team statistics, head-to-head, transfers, the TV schedule, news stories and videos, in football, with futsal,<br>
 volleyball, basketball and handball leagues and news for other sports. No API key or account is needed.<br>
@@ -21,7 +21,7 @@ It works in Claude, Cursor, Copilot and any other MCP client.
 
 ## For AI agents
 
-- **What:** unofficial MCP server (model context protocol) for varzesh3.com: scores of a day across leagues, one match (events, lineups, referee, stadium, summary video), league tables (also groups and cup brackets), round-by-round fixtures and results, top scorers and other player rankings, team pages (form, squad, transfers), a team's results and next matches, news (latest, most read, by team or league), news story text, videos and search.
+- **What:** unofficial MCP server (model context protocol) for varzesh3.ir: scores of a day across leagues, one match (events, lineups, referee, stadium, summary video), league tables (also groups and cup brackets), round-by-round fixtures and results, top scorers and other player rankings, team pages (form, squad, transfers), a team's results and next matches, news (latest, most read, by team or league), news story text, videos and search.
 - **Install:** `uvx varzesh3-mcp` or `claude mcp add varzesh3 -- uvx varzesh3-mcp`. Transport: stdio. Needs [uv](https://docs.astral.sh/uv/getting-started/installation/) (Python 3.10+).
 - **Auth:** none, no API key or account. Optional `VARZESH3_MCP_PROXY` (HTTP proxy URL, or a comma-separated list); system proxy settings are ignored.
 - **Access:** read-only. It cannot log in, comment, vote or follow, so no confirmation is needed before calling any tool.
@@ -30,6 +30,7 @@ It works in Claude, Cursor, Copilot and any other MCP client.
 - **Do not use when:** the user wants per-match possession or shot statistics (Varzesh3 has none; team season averages are in `v3_league_stats`), betting odds, or player career statistics.
 - **Output:** compact JSON. Dates are Persian (Jalali) as the site shows them, times are Tehran time, scores are "home-away". Names and news are Persian.
 - **Machine-readable:** [`server.json`](https://github.com/sepehr071/varzesh3-mcp/blob/main/server.json).
+- **Domain:** the site is varzesh3.ir. The old varzesh3.com domain is dead since the November 2026 outage; the API subdomains (web-api, search-api, video) moved to varzesh3.ir with it.
 
 ## What it can do
 
@@ -114,7 +115,7 @@ All 18 tools are annotated `readOnlyHint: true`.
 
 <div dir="rtl">
 
-**varzesh3-mcp** یک سرور MCP غیررسمی و فقط‌خواندنی برای ورزش سه (varzesh3.com) است. با آن دستیار هوش مصنوعی می‌تواند نتایج زنده، جزئیات بازی (گل‌ها، کارت‌ها، ترکیب)، جدول لیگ‌ها، برنامه و نتایج، آمار بازیکنان، صفحه تیم‌ها، اخبار و ویدیوها را بخواند. نیازی به کلید API یا حساب کاربری نیست.
+**varzesh3-mcp** یک سرور MCP غیررسمی و فقط‌خواندنی برای ورزش سه (varzesh3.ir) است. با آن دستیار هوش مصنوعی می‌تواند نتایج زنده، جزئیات بازی (گل‌ها، کارت‌ها، ترکیب)، جدول لیگ‌ها، برنامه و نتایج، آمار بازیکنان، صفحه تیم‌ها، اخبار و ویدیوها را بخواند. نیازی به کلید API یا حساب کاربری نیست. دامنهٔ جدید سایت varzesh3.ir است؛ دامنهٔ قبلی varzesh3.com از آبان ۱۴۰۵ (نوامبر ۲۰۲۶) دیگر در دسترس نیست.
 
 نصب: `claude mcp add varzesh3 -- uvx varzesh3-mcp`
 

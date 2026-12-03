@@ -16,7 +16,7 @@
   "host": {
     "id": 6,
     "name": "پرسپولیس",
-    "logo": "https://match-cdn.varzesh3.com/football-team/zwlji1u1.png",
+    "logo": "https://match-cdn.varzesh3.ir/football-team/zwlji1u1.png",
     "link": "/football/team/6/پرسپولیس",
     "style": {
       "backgroundColor": "#d70808",
@@ -27,7 +27,7 @@
   "guest": {
     "id": 10,
     "name": "سپاهان",
-    "logo": "https://match-cdn.varzesh3.com/football-team/01150477.png",
+    "logo": "https://match-cdn.varzesh3.ir/football-team/01150477.png",
     "link": "/football/team/10/سپاهان",
     "style": {
       "backgroundColor": "#f8e305",
@@ -37,7 +37,7 @@
   },
   "league": {
     "title": "لیگ برتر ایران",
-    "logo": "https://match-cdn.varzesh3.com/football-league/byyk02rb.png",
+    "logo": "https://match-cdn.varzesh3.ir/football-league/byyk02rb.png",
     "link": "/football/league/6/%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/1404-1405",
     "season": "1404-1405"
   },
@@ -45,8 +45,8 @@
     "id": 445406,
     "title": "خلاصه بازی پرسپولیس 2 - سپاهان 1",
     "publishedOn": " 3 بهمن 1404",
-    "link": "https://video.varzesh3.com/video/445406/خلاصه-بازی-پرسپولیس-2-سپاهان-1",
-    "cover": "https://video-icdn.varzesh3.com/covers/2026/01/23/C/tawrqxsx.png",
+    "link": "https://video.varzesh3.ir/video/445406/خلاصه-بازی-پرسپولیس-2-سپاهان-1",
+    "cover": "https://video-icdn.varzesh3.ir/covers/2026/01/23/C/tawrqxsx.png",
     "viewCount": "136.2K",
     "duration": "06:27",
     "category": {
@@ -134,7 +134,7 @@
       "eventType": 1,
       "side": 0,
       "scope": 3,
-      "videoLink": "https://video.varzesh3.com/video/445401/",
+      "videoLink": "https://video.varzesh3.ir/video/445401/",
       "description": "گل دقیقه 53 اوستون اورونوف",
       "rawTime": 53,
       "matchId": 441601,
@@ -168,7 +168,7 @@
       "eventType": 1,
       "side": 0,
       "scope": 3,
-      "videoLink": "https://video.varzesh3.com/video/445403/",
+      "videoLink": "https://video.varzesh3.ir/video/445403/",
       "description": "گل دقیقه 72 ایگور سرگیف",
       "rawTime": 72,
       "matchId": 441601,
@@ -241,7 +241,7 @@
       "eventType": 2,
       "side": 0,
       "scope": 3,
-      "videoLink": "https://video.varzesh3.com/video/445410/",
+      "videoLink": "https://video.varzesh3.ir/video/445410/",
       "description": "کارت قرمز دقیقه 90+5 ایگور سرگیف",
       "rawTime": 95,
       "matchId": 441601,
@@ -271,7 +271,7 @@
       "eventType": 5,
       "side": 1,
       "scope": 3,
-      "videoLink": "https://video.varzesh3.com/video/445412/",
+      "videoLink": "https://video.varzesh3.ir/video/445412/",
       "description": "پنالتی با کمک داور ویدیویی دقیقه 90+9 مجید علیاری",
       "rawTime": 99,
       "matchId": 441601,
@@ -300,7 +300,7 @@
       "eventType": 3,
       "side": 1,
       "scope": 3,
-      "videoLink": "https://video.varzesh3.com/video/445411/",
+      "videoLink": "https://video.varzesh3.ir/video/445411/",
       "description": "پنالتی دقیقه 90+13 ریکاردو آلوز",
       "rawTime": 103,
       "matchId": 441601,
@@ -751,9 +751,9 @@
   "isLive": false,
   "scheduledStartOnUtc": "2026-01-23T10:30:00Z",
   "hasPrediction": false,
-  "cover": "https://album-cdn.varzesh3.com/album/photos/2025/08/26/A/0acdfju34.JPG?p=20",
+  "cover": "https://album-cdn.varzesh3.ir/album/photos/2025/08/26/A/0acdfju34.JPG?p=20",
   "seoInfo": {
-    "canonicalHref": "https://www.varzesh3.com/football/match/441601/بازی-پرسپولیس-سپاهان",
+    "canonicalHref": "https://www.varzesh3.ir/football/match/441601/بازی-پرسپولیس-سپاهان",
     "title": "نتیجه بازی پرسپولیس مقابل سپاهان 2-1 - لیگ برتر ایران - 3 بهمن 1404 | خلاصه و آمار",
     "description": "ویدیو، اخبار و اتفاقات بازی پرسپولیس - سپاهان 3 بهمن 1404 در رقابتهای لیگ برتر ایران",
     "twitterCard": "summary_large_image",
@@ -762,17 +762,17 @@
   },
   "_links": [
     {
-      "href": "https://web-api.varzesh3.com/v1.0/football/matches/441601/videos/tabs",
+      "href": "https://web-api.varzesh3.ir/v1.0/football/matches/441601/videos/tabs",
       "rel": "get-videos",
       "method": "GET"
     },
     {
-      "href": "https://web-api.varzesh3.com/v1.0/football/matches/441601/albums",
+      "href": "https://web-api.varzesh3.ir/v1.0/football/matches/441601/albums",
       "rel": "get-albums",
       "method": "GET"
     },
     {
-      "href": "https://biz.varzesh3.com/items/match",
+      "href": "https://biz.varzesh3.ir/items/match",
       "rel": "ads",
       "method": "GET"
     }

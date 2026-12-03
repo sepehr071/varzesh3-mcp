@@ -1,4 +1,4 @@
-"""Shared async HTTP client for the public APIs behind varzesh3.com (web-api and search-api).
+"""Shared async HTTP client for the public APIs behind varzesh3.ir (web-api and search-api).
 
 Every tool goes through `fetch`, which caps concurrency, caches answers briefly and turns HTTP failures
 into `ToolError` messages the model can act on.
@@ -19,9 +19,9 @@ from curl_cffi.const import CurlOpt
 from httpx_curl_cffi import AsyncCurlTransport
 from mcp.server.mcpserver.exceptions import ToolError
 
-API = "https://web-api.varzesh3.com"
-SEARCH = "https://search-api.varzesh3.com/v1.0/query"
-SITE = "https://www.varzesh3.com"
+API = "https://web-api.varzesh3.ir"
+SEARCH = "https://search-api.varzesh3.ir/v1.0/query"
+SITE = "https://varzesh3.ir"
 
 HEADERS = {
     # User-Agent, sec-ch-ua and TLS come from the impersonated Chrome profile (see _get_client).
@@ -40,8 +40,8 @@ CACHE_MAX = 128
 RETRY_DELAY = 0.5  # seconds, doubled per retry
 MAX_BODY = 5_000_000  # bytes; larger responses are refused
 AXIOS = "*/*"
-# www.varzesh3.com calls these hosts from the browser (checked in Chrome 2026-11-01). Doubles as the allowlist.
-HOSTS = {"web-api.varzesh3.com", "search-api.varzesh3.com"}
+# varzesh3.ir calls these hosts from the browser (re-checked after the November 2026 domain move). Doubles as the allowlist.
+HOSTS = {"web-api.varzesh3.ir", "search-api.varzesh3.ir"}
 
 _transport: httpx.AsyncBaseTransport | None = None
 _client: httpx.AsyncClient | None = None
@@ -133,7 +133,7 @@ def _get_client() -> tuple[httpx.AsyncClient, asyncio.Semaphore]:
 
 
 async def fetch(url: str, params: dict[str, Any] | None = None) -> Any:
-    """GET an endpoint the way varzesh3.com's web app does and return the parsed JSON body.
+    """GET an endpoint the way varzesh3.ir's web app does and return the parsed JSON body.
 
     Retried up to MAX_RETRIES times on timeout, network error, 5xx or 429, with jittered exponential
     backoff or after Retry-After when sent. 403 is never retried.
