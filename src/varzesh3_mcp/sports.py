@@ -171,7 +171,7 @@ def _video_item(v: dict) -> dict:
         "duration": v.get("duration"),
         "views": v.get("viewCountHumanReadable"),
         "published": v.get("persianPublishedOn"),
-        "url": f"https://video.varzesh3.com/video/{v.get('id')}",
+        "url": f"https://video.varzesh3.ir/video/{v.get('id')}",
     }
 
 
@@ -773,7 +773,7 @@ async def v3_videos(
 ) -> dict:
     """Get Varzesh3 videos (goals, match summaries, interviews): latest, or about one team, league, match or player.
 
-    Each video has a page url on video.varzesh3.com.
+    Each video has a page url on video.varzesh3.ir.
     """
     if scope == "latest":
         d = await fetch(f"{API}/v1.0/videos", {"skip": skip, "take": take})

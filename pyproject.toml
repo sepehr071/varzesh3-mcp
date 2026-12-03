@@ -1,7 +1,7 @@
 [project]
 name = "varzesh3-mcp"
-version = "0.2.2"
-description = "Unofficial read-only MCP server for Varzesh3 (varzesh3.com), the Iranian sports site: live scores, tables, fixtures, teams, top scorers, news."
+version = "0.2.3"
+description = "Unofficial read-only MCP server for Varzesh3 (varzesh3.ir), the Iranian sports site: live scores, tables, fixtures, teams, top scorers, news."
 readme = "README.md"
 license = "PolyForm-Noncommercial-1.0.0"
 license-files = ["LICENSE"]

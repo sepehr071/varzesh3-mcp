@@ -174,7 +174,7 @@ async def test_news_article_videos_search(client, api):
     assert {"kind": "team", "id": 6, "name": "پرسپولیس"} in r["tags"]
     api["/v1.0/videos"] = fixture("videos.json")
     r = (await client.call_tool("v3_videos", {})).structured_content
-    assert r["videos"][0]["url"].startswith("https://video.varzesh3.com/video/")
+    assert r["videos"][0]["url"].startswith("https://video.varzesh3.ir/video/")
     api["/v1.0/football/matches/497496/videos/tabs"] = [{"title": "همه", "items": fixture("videos.json")["items"]}]
     r = (await client.call_tool("v3_videos", {"scope": "match", "id": 497496, "take": 2})).structured_content
     assert len(r["videos"]) == 2
@@ -294,6 +294,6 @@ async def test_requests_look_like_the_site_frontend(api):
     await http.fetch(http.SEARCH, {"q": "x"})
     for r in api.calls:
         h = r.headers
-        assert h["accept"] == "*/*" and h["origin"] == "https://www.varzesh3.com"
-        assert h["referer"] == "https://www.varzesh3.com/" and h["sec-fetch-site"] == "same-site"
+        assert h["accept"] == "*/*" and h["origin"] == "https://varzesh3.ir"
+        assert h["referer"] == "https://varzesh3.ir/" and h["sec-fetch-site"] == "same-site"
         assert h["sec-fetch-mode"] == "cors" and h["sec-fetch-dest"] == "empty" and h["priority"] == "u=1, i"

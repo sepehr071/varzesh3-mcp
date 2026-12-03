@@ -12,8 +12,9 @@ from . import __version__, sports  # noqa: F401  (imports register the tools)
 from .registry import TOOLS
 
 INSTRUCTIONS = """\
-Unofficial, read-only access to Varzesh3 (ورزش سه, varzesh3.com), the biggest Iranian sports site: the same public
-data its web pages show to anyone without an account. Nothing here can log in, comment, vote or follow.
+Unofficial, read-only access to Varzesh3 (ورزش سه, varzesh3.ir), the biggest Iranian sports site: the same public
+data its web pages show to anyone without an account. Nothing here can log in, comment, vote or follow. Varzesh3 moved
+from varzesh3.com to varzesh3.ir in November 2026 (the old domain is gone).
 
 Flows: "Perspolis result today" -> v3_scores -> v3_match. "Persian Gulf Pro League table" -> v3_standings(6). "Top
 scorers in La Liga" -> v3_league for the id -> v3_top_players. "Latest news about Esteghlal" -> v3_search("استقلال")

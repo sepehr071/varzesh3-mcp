@@ -2,11 +2,11 @@
   "id": 497496,
   "host": {
     "name": "نساجی مازندران",
-    "logo": "https://match-cdn.varzesh3.com/football-team/01323791.png"
+    "logo": "https://match-cdn.varzesh3.ir/football-team/01323791.png"
   },
   "guest": {
     "name": "پرسپولیس",
-    "logo": "https://match-cdn.varzesh3.com/football-team/zwlji1u1.png"
+    "logo": "https://match-cdn.varzesh3.ir/football-team/zwlji1u1.png"
   },
   "scoreStats": [
     {
@@ -39,12 +39,12 @@
   "predictionPossibility": 2,
   "_links": [
     {
-      "href": "https://web-api.varzesh3.com/api/Prediction/497496/save",
+      "href": "https://web-api.varzesh3.ir/api/Prediction/497496/save",
       "rel": "save",
       "method": "POST"
     },
     {
-      "href": "https://pishbini.varzesh3.com/predict/497496",
+      "href": "https://pishbini.varzesh3.ir/predict/497496",
       "rel": "page",
       "method": "GET"
     }
