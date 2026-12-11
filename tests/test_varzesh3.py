@@ -292,8 +292,9 @@ async def test_requests_look_like_the_site_frontend(api):
     api["/v1.0/query"] = {}
     await http.fetch(f"{http.API}/v2.0/livescore/today")
     await http.fetch(http.SEARCH, {"q": "x"})
-    for r in api.calls:
+    assert [r.url.host for r in api.calls] == ["web-api.varzesh3.com", "search-api.varzesh3.ir"]
+    for r, site in zip(api.calls, ("https://www.varzesh3.com", "https://www.varzesh3.ir"), strict=True):
         h = r.headers
-        assert h["accept"] == "*/*" and h["origin"] == "https://www.varzesh3.com"
-        assert h["referer"] == "https://www.varzesh3.com/" and h["sec-fetch-site"] == "same-site"
+        assert h["accept"] == "*/*" and h["origin"] == site
+        assert h["referer"] == f"{site}/" and h["sec-fetch-site"] == "same-site"
         assert h["sec-fetch-mode"] == "cors" and h["sec-fetch-dest"] == "empty" and h["priority"] == "u=1, i"
